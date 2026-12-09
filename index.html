@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tic Tac Toe</h1>
+        <div id="points-container">
+            <span id="player1-points"></span>
+            X
+            <span id="bar-divisor">|</span>
+            <span id="player2-points"></span>
+            O
+        </div>
+    </header>
+    <main>
+        <button id="btn-reset">Reset</button>
+        <div id="tic-tac-toe-grid">
+            <div class="xo-container" id="0,0"></div>
+            <div class="xo-container" id="0,1" style="
+                border-left: solid 4px grey;
+                border-bottom: solid 2px grey;
+                border-right: solid 4px grey;
+            "></div>
+            <div class="xo-container" id="0,2"></div>
+
+            <div class="xo-container" id="1,0" style="
+                border-right: solid 2px grey;
+                border-bottom: solid 4px grey;
+                border-top: solid 4px grey;
+            "></div>
+
+            <div class="xo-container" id="1,1" style="
+                border: solid 2px grey;
+            "></div>
+            
+            <div class="xo-container" id="1,2" style="
+                border-left: solid 2px grey;
+                border-top: solid 4px grey;
+                border-bottom: solid 4px grey;
+            "></div>
+
+            <div class="xo-container" id="2,0"></div>
+            <div class="xo-container" id="2,1" style="
+                border-left: solid 4px grey;
+                border-top: solid 2px grey;
+                border-right: solid 4px grey;
+            "></div>
+            <div class="xo-container" id="2,2"></div>
+        </div>
+    </main>
+    <script src="game.js"></script>
+</body>
+</html>
